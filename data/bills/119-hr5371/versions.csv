@@ -1,0 +1,6 @@
+code,name,date,package,xml_url,source_url,fetched_at
+ih,Introduced in House,2025-09-16,BILLS-119hr5371ih,https://www.govinfo.gov/content/pkg/BILLS-119hr5371ih/xml/BILLS-119hr5371ih.xml,https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5371.xml,2026-12-19T23:19:48Z
+pcs,Placed on Calendar Senate,2025-09-19,BILLS-119hr5371pcs,https://www.govinfo.gov/content/pkg/BILLS-119hr5371pcs/xml/BILLS-119hr5371pcs.xml,https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5371.xml,2026-12-19T23:19:48Z
+eh,Engrossed in House,2025-09-19,BILLS-119hr5371eh,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5371.xml,2026-12-19T23:19:48Z
+eas,Engrossed Amendment Senate,2025-11-10,BILLS-119hr5371eas,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eas/xml/BILLS-119hr5371eas.xml,https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5371.xml,2026-12-19T23:19:48Z
+enr,Enrolled Bill,,BILLS-119hr5371enr,https://www.govinfo.gov/content/pkg/BILLS-119hr5371enr/xml/BILLS-119hr5371enr.xml,https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5371.xml,2026-12-19T23:19:48Z

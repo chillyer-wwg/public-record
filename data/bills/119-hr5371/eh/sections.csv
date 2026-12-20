@@ -1,0 +1,115 @@
+unit,path,enum,header,words,flags,part,hash,source_url,fetched_at
+u0001,,1.,SHORT TITLE,16,,,b86779b9e91c,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0002,,2.,TABLE OF CONTENTS,77,,,b66644b6d60f,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0003,,3.,REFERENCES,31,,,8d6fb3676726,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0004,"A CONTINUING APPROPRIATIONS ACT, 2026",,,48,,,6db94a3ce4b6,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0005,"A CONTINUING APPROPRIATIONS ACT, 2026",101.,,188,,,873ac82f2525,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0006,"A CONTINUING APPROPRIATIONS ACT, 2026",102.,,174,,,b106d8aff639,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0007,"A CONTINUING APPROPRIATIONS ACT, 2026",103.,,25,,,ef9fc4495319,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0008,"A CONTINUING APPROPRIATIONS ACT, 2026",104.,,46,,,e749bf64b9f0,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0009,"A CONTINUING APPROPRIATIONS ACT, 2026",105.,,40,,,7c9680f0d5e2,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0010,"A CONTINUING APPROPRIATIONS ACT, 2026",106.,,84,,,eab4e15c032f,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0011,"A CONTINUING APPROPRIATIONS ACT, 2026",107.,,34,,,9a3d86a0cee6,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0012,"A CONTINUING APPROPRIATIONS ACT, 2026",108.,,61,override:2,,813b2bcd0538,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0013,"A CONTINUING APPROPRIATIONS ACT, 2026",109.,,80,,,36470dbe28f8,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0014,"A CONTINUING APPROPRIATIONS ACT, 2026",110.,,33,,,014f156c5e84,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0015,"A CONTINUING APPROPRIATIONS ACT, 2026",111.,,131,,,990912bf99e0,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0016,"A CONTINUING APPROPRIATIONS ACT, 2026",112.,,76,,,fe8144ef7475,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0017,"A CONTINUING APPROPRIATIONS ACT, 2026",113.,,64,,,d142110c96e7,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0018,"A CONTINUING APPROPRIATIONS ACT, 2026",114.,,298,override:1,,d2b1511c5c45,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0019,"A CONTINUING APPROPRIATIONS ACT, 2026",115.,,280,,,0cc56ff0a222,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0020,"A CONTINUING APPROPRIATIONS ACT, 2026",116.,,35,,,8564cb25a112,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0021,"A CONTINUING APPROPRIATIONS ACT, 2026",117.,,49,,,513e70071f2a,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0022,"A CONTINUING APPROPRIATIONS ACT, 2026",118.,,30,,,2fe066625c90,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0023,"A CONTINUING APPROPRIATIONS ACT, 2026",119.,,73,,,661aca64f283,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0024,"A CONTINUING APPROPRIATIONS ACT, 2026",120.,,105,,,d022a41687c4,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0025,"A CONTINUING APPROPRIATIONS ACT, 2026",121.,,27,,,91d767b59307,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0026,"A CONTINUING APPROPRIATIONS ACT, 2026",122.,,32,,,11e14b856d64,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0027,"A CONTINUING APPROPRIATIONS ACT, 2026",123.,,69,,,dabebad4af46,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0028,"A CONTINUING APPROPRIATIONS ACT, 2026",124.,,74,,,3d54928ec855,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0029,"A CONTINUING APPROPRIATIONS ACT, 2026",125.,,31,,,9085bb6749b1,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0030,"A CONTINUING APPROPRIATIONS ACT, 2026",126.,,63,,,c1cfbc80ac80,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0031,"A CONTINUING APPROPRIATIONS ACT, 2026",127.,,27,,,a33ae3388976,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0032,"A CONTINUING APPROPRIATIONS ACT, 2026",128.,,91,,,b2c093b321c3,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0033,"A CONTINUING APPROPRIATIONS ACT, 2026",129.,,61,,,8f71a71bf456,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0034,"A CONTINUING APPROPRIATIONS ACT, 2026",130.,,82,,,42302771f615,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0035,"A CONTINUING APPROPRIATIONS ACT, 2026",131.,,71,,,4af37bfcd0d2,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0036,"A CONTINUING APPROPRIATIONS ACT, 2026",132.,,108,,,d25f33845dc6,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0037,"A CONTINUING APPROPRIATIONS ACT, 2026",133.,,26,,,ec85c5fb9578,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0038,"A CONTINUING APPROPRIATIONS ACT, 2026",134.,,52,,,570ffb9787f5,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0039,"A CONTINUING APPROPRIATIONS ACT, 2026",135.,,47,,,8f4925492d5d,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0040,"A CONTINUING APPROPRIATIONS ACT, 2026",136.,,71,,,9e1394d8ed82,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0041,"A CONTINUING APPROPRIATIONS ACT, 2026",137.,,31,,,14ba2276bfc5,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0042,"A CONTINUING APPROPRIATIONS ACT, 2026",138.,,41,,,cadd417348b1,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0043,"A CONTINUING APPROPRIATIONS ACT, 2026",139.,,55,,,51429a10166f,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0044,"A CONTINUING APPROPRIATIONS ACT, 2026",140.,,32,,,0df838e973d9,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0045,"A CONTINUING APPROPRIATIONS ACT, 2026",141.,,32,surveillance:1,,fb361b9e8876,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0046,"A CONTINUING APPROPRIATIONS ACT, 2026",142.,,31,,,3ba8baf97272,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0047,"A CONTINUING APPROPRIATIONS ACT, 2026",143.,,27,,,f2f795e569d8,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0048,"A CONTINUING APPROPRIATIONS ACT, 2026",144.,,44,,,4c32c425895a,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0049,"A CONTINUING APPROPRIATIONS ACT, 2026",145.,,36,,,2bdc70e3f93f,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0050,"A CONTINUING APPROPRIATIONS ACT, 2026",146.,,147,,,44da7bcb63bb,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0051,"A CONTINUING APPROPRIATIONS ACT, 2026",147.,,193,environment:1,,d43dba1a9ed6,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0052,"A CONTINUING APPROPRIATIONS ACT, 2026",148.,,99,,,d045f9e2cb76,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0053,"A CONTINUING APPROPRIATIONS ACT, 2026",149.,,72,,,68fa7888c648,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0054,"A CONTINUING APPROPRIATIONS ACT, 2026",150.,,42,congress_itself:1;override:1,,6582ab942ecf,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0055,"A CONTINUING APPROPRIATIONS ACT, 2026",151.,,116,,,a6161d04e2df,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0056,"A CONTINUING APPROPRIATIONS ACT, 2026",152.,,110,,,ea1470f0e65b,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0057,"A CONTINUING APPROPRIATIONS ACT, 2026",153.,,48,,,565e28f92085,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0058,"A CONTINUING APPROPRIATIONS ACT, 2026",154.,,53,named_beneficiary:1,,f2922e7f81c3,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0059,"A CONTINUING APPROPRIATIONS ACT, 2026",155.,,167,,,945d0b71b67f,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0060,"A CONTINUING APPROPRIATIONS ACT, 2026",156.,,34,,,2bf329c5915f,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0061,"A CONTINUING APPROPRIATIONS ACT, 2026",157.,,34,,,ffda20825fac,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0062,"A CONTINUING APPROPRIATIONS ACT, 2026",,,11,,,60b90498fa06,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0063,B MISCELLANEOUS EXTENSIONS,101.,United States grain standards,89,,,4457845cb945,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0064,C HEALTH EXTENDERS / I Public Health Extenders,101.,"Extension for community health centers, National Health Service Corps, and teaching health centers that operate GME programs",333,,,4ad8c816904b,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0065,C HEALTH EXTENDERS / I Public Health Extenders,102.,Extension of special diabetes programs,163,,,0bf544bf5540,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0066,C HEALTH EXTENDERS / I Public Health Extenders,103.,National health security extensions,174,,,c3ec4c86dc17,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0067,C HEALTH EXTENDERS / II Medicare,201.,Extension of increased inpatient hospital payment adjustment for certain low-volume hospitals,264,override:1,,785d08b738b4,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0068,C HEALTH EXTENDERS / II Medicare,202.,Extension of the Medicare-dependent hospital (MDH) program,165,,,1cb26cc40b10,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0069,C HEALTH EXTENDERS / II Medicare,203.,Extension of add-on payments for ambulance services,57,,,71a2f3a89fde,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0070,C HEALTH EXTENDERS / II Medicare,204.,"Extension of funding for quality measure endorsement, input, and selection",54,,,934ec7325874,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0071,C HEALTH EXTENDERS / II Medicare,205.,Extension of funding outreach and assistance for low-income programs,137,,,5d8bb464b106,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0072,C HEALTH EXTENDERS / II Medicare,206.,Extension of the work geographic index floor,30,,,427d77eb3387,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0073,C HEALTH EXTENDERS / II Medicare,207.,Extension of certain telehealth flexibilities,364,,,3c2c214328a9,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0074,C HEALTH EXTENDERS / II Medicare,208.,Extending acute hospital care at home waiver authorities,31,override:1,,e4ebed16324a,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0075,C HEALTH EXTENDERS / II Medicare,209.,Extension of temporary inclusion of authorized oral antiviral drugs as covered part D drugs,37,,,bf6c96a00cb3,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0076,C HEALTH EXTENDERS / II Medicare,210.,Extension of funding for Medicare hospice surveys,74,,,8843c3122a1c,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0077,C HEALTH EXTENDERS / II Medicare,211.,Medicare improvement fund,35,,,7bc386e9f2b7,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0078,C HEALTH EXTENDERS / III Human Services,301.,Sexual risk avoidance education extension,391,,,9f8768ec15b4,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0079,C HEALTH EXTENDERS / III Human Services,302.,Personal responsibility education extension,416,,,fca16a8ea4ac,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0080,C HEALTH EXTENDERS / III Human Services,303.,Extension of funding for family-to-family health information centers,74,,,66935784beda,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0081,C HEALTH EXTENDERS / IV Medicaid,401.,Modifying certain disproportionate share hospital allotments,212,,,8aa94e71e022,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0082,C HEALTH EXTENDERS / V Food and Drug Administration,501.,Short title,16,,,66e8b423d195,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0083,C HEALTH EXTENDERS / V Food and Drug Administration,502.,Finding,103,,,efbecfdfd85d,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0084,C HEALTH EXTENDERS / V Food and Drug Administration,503.,Definitions,150,,,82ae6d995205,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0085,C HEALTH EXTENDERS / V Food and Drug Administration,504.,Authority to assess and use OTC monograph fees,1553,zeroed_out:1,,1fc0d84ffcc1,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0086,C HEALTH EXTENDERS / V Food and Drug Administration,505.,Reauthorization; reporting requirements,891,,,928cc8214cf3,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0087,C HEALTH EXTENDERS / V Food and Drug Administration,506.,Treatment of active ingredients for topical administration,466,,,7361283f1736,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0088,C HEALTH EXTENDERS / V Food and Drug Administration,507.,Increasing the clarity and predictability of the process for developing applications for Rx-to-nonprescription switches,940,,,79c7710b9062,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0089,C HEALTH EXTENDERS / V Food and Drug Administration,508.,Regulation of certain nonprescription drugs that are marketed without an approved drug application,85,,,b6edf22b9744,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0090,C HEALTH EXTENDERS / V Food and Drug Administration,509.,Sunset dates,53,sunset_or_repeal:3,,f372afcd27bc,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0091,C HEALTH EXTENDERS / V Food and Drug Administration,510.,Effective date,70,,,c7a3b211f891,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0092,C HEALTH EXTENDERS / V Food and Drug Administration,511.,Savings clause,72,,,d80225a6aad4,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0093,C HEALTH EXTENDERS / VI No Surprises Act Implementation,601.,Extending availability of funding for No Surprises Act implementation,118,,,3693e7249ea1,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0094,I Health Care Matters,101.,Extension of authority for collection of copayments for hospital care and nursing home care,35,,,01898dcc73c9,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0095,I Health Care Matters,102.,Extension of requirement to provide nursing home care to certain veterans with service-connected disabilities,35,,,1e2347c0d3e3,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0096,I Health Care Matters,103.,Extension of Staff Sergeant Parker Gordon Fox Suicide Prevention Grant Program,63,,,afcc1dfb231f,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0097,I Health Care Matters,104.,Extension of funding for expansion of Rural Access Network for Growth Enhancement Program,42,,,88bce8dcd4c7,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0098,II Benefits,201.,Extension of requirement for quarterly briefings on administration of authorities relating to determinations regarding presumptions of service connection based on toxic exposure,92,,,18123b4342d3,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0099,II Benefits,202.,Extension of requirement relating to restoration of entitlement to educational assistance in cases of closure or disapproval of educational institutions,41,,,7210ef6e130c,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0100,II Benefits,203.,Extension of temporary clarification of licensure requirements for contractor medical professionals to perform medical disability examinations for the Department of Veterans Affairs under pilot program for use of contract physicians for disability examinations,71,,,149b6544c4fe,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0101,II Benefits,204.,Extension of authority to maintain regional office in Republic of Philippines,32,,,47298beeea9a,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0102,III Housing,301.,Extension of authorization of appropriations for homeless women veterans and homeless veterans with children reintegration grant program,34,,,55855ba0b29b,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0103,III Housing,302.,Extension of authority for treatment and rehabilitation for seriously mentally ill and homeless veterans,64,,,8424687ccb44,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0104,III Housing,303.,Extension of funding for financial assistance for supportive services for very low-income veteran families in permanent housing,60,,,da43d76199a8,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0105,III Housing,304.,Extension of funding for grant program for homeless veterans with special needs,53,,,0c8b6672001b,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0106,III Housing,305.,Extension of authority to provide assistance for specially adapted housing for disabled veterans residing temporarily in housing owned by a family member,43,,,66566abb91fc,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0107,III Housing,306.,Extension of authority for specially adapted housing assistive technology grant program,32,,,5e10426f5cd8,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0108,III Housing,307.,Improvements to Partial Claim Program of the Department of Veterans Affairs,545,override:1,,f9f1559630e1,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0109,III Housing,308.,Government Accountability Office reports on Partial Claim Program of the Department of Veterans Affairs and other matters,654,,,a9b91ee6a772,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0110,IV Other Matters,401.,Extension of subpoena authority of Inspector General of Department of Veterans Affairs,33,,,29e5f24fb98e,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0111,IV Other Matters,402.,Extension of authority for Secretary of Veterans Affairs to transport individuals to and from facilities of Department of Veterans Affairs,41,,,2acc0e9687a2,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0112,IV Other Matters,403.,Extension of authority relating to vendee loan program,51,,,d83031919ffe,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0113,IV Other Matters,404.,Extension of authority for transfer of real property,29,,,0ee3476dc1fe,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
+u0114,E MISCELLANEOUS,101.,BUDGETARY EFFECTS,178,,,db9dce99d291,https://www.govinfo.gov/content/pkg/BILLS-119hr5371eh/xml/BILLS-119hr5371eh.xml,2025-09-19
