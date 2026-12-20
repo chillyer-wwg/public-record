@@ -1,0 +1,16 @@
+id,quote_found,unit,enum,header,section_matches,flags,special,read_first,units,flagged_units,special_units,read_first_units,surfaced_by_diff,source_url,run_date
+senate-data-suit,yes,u0339,213.,REQUIRING SENATE NOTIFICATION FOR DISCLOSURE OF SENATE DATA,yes,congress_itself:38;definition_carveout:2;liability_shield:2;override:3;right_to_sue:1;surveillance:1,yes,yes,559,140,48,10,added,https://www.govinfo.gov/content/pkg/BILLS-119hr5371enr/xml/BILLS-119hr5371enr.xml,2026-12-19
+hemp-thc-redefinition,yes,u0233,781.,,yes,definition_carveout:3,yes,no,559,140,48,10,added,https://www.govinfo.gov/content/pkg/BILLS-119hr5371enr/xml/BILLS-119hr5371enr.xml,2026-12-19
+obbba-cafe-zero,yes,u0062,40006.,Corporate average fuel economy civil penalties,yes,zeroed_out:2,yes,no,310,146,85,13,added,https://www.govinfo.gov/content/pkg/BILLS-119hr1enr/xml/BILLS-119hr1enr.xml,2026-12-19
+ndaa26-fbi-notice,yes,u0823,6521.,Notice of counterintelligence assessments and investigations by the Federal Bureau of Investigation of candidates for or holders of Federal office,yes,congress_itself:3,no,no,1133,259,163,19,,https://www.govinfo.gov/content/pkg/BILLS-119s1071enr/xml/BILLS-119s1071enr.xml,2026-12-19
+fra-mvp,yes,u0119,324.,Expediting completion of the Mountain Valley Pipeline,yes,environment:15;judicial_review:4;override:3,yes,yes,120,98,12,4,,https://www.govinfo.gov/content/pkg/BILLS-118hr3746enr/xml/BILLS-118hr3746enr.xml,2026-12-19
+epact05-fracking,"no XML (GovInfo returned a web page, not XML)",,,,,,,,,,,,,https://www.govinfo.gov/content/pkg/BILLS-109hr6enr/xml/BILLS-109hr6enr.xml,2026-12-19
+monsanto-rider,yes,u0121,735.,,yes,override:1,yes,no,906,301,129,8,added,https://www.govinfo.gov/content/pkg/BILLS-113hr933enr/xml/BILLS-113hr933enr.xml,2026-12-19
+wolf-delisting,yes,u0654,1713.,,yes,judicial_review:1;override:2,yes,no,934,303,153,5,,https://www.govinfo.gov/content/pkg/BILLS-112hr1473enr/xml/BILLS-112hr1473enr.xml,2026-12-19
+cisa-2015,yes,u2059,106.,Protection from liability,yes,liability_shield:2,yes,no,2281,817,412,62,,https://www.govinfo.gov/content/pkg/BILLS-114hr2029enr/xml/BILLS-114hr2029enr.xml,2026-12-19
+cloud-act,yes,u2232,103.,Preservation of records; comity analysis of legal process,yes,surveillance:1,no,no,2235,771,363,55,,https://www.govinfo.gov/content/pkg/BILLS-115hr1625enr/xml/BILLS-115hr1625enr.xml,2026-12-19
+risaa-ecsp,yes,u0025,25.,Definition of electronic communication service provider,yes,surveillance:2,no,no,25,22,5,5,added,https://www.govinfo.gov/content/pkg/BILLS-118hr7888enr/xml/BILLS-118hr7888enr.xml,2026-12-19
+prep-act,"no XML (GovInfo returned a web page, not XML)",,,,,,,,,,,,,https://www.govinfo.gov/content/pkg/BILLS-109hr2863enr/xml/BILLS-109hr2863enr.xml,2026-12-19
+hsa-thimerosal,"no XML (GovInfo returned a web page, not XML)",,,,,,,,,,,,,https://www.govinfo.gov/content/pkg/BILLS-107hr5005enr/xml/BILLS-107hr5005enr.xml,2026-12-19
+dodd-frank-929i,yes,u0284,929I.,Protecting confidentiality of materials submitted to the Commission,yes,named_beneficiary:1;secrecy:3,yes,yes,544,207,132,44,,https://www.govinfo.gov/content/pkg/BILLS-111hr4173enr/xml/BILLS-111hr4173enr.xml,2026-12-19
+swaps-pushout,yes,u0834,630.,,yes,override:1,yes,no,1891,679,318,46,,https://www.govinfo.gov/content/pkg/BILLS-113hr83enr/xml/BILLS-113hr83enr.xml,2026-12-19
