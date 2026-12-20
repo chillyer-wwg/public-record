@@ -1,0 +1,559 @@
+---
+date: 2026-12-19
+as_of: 2026-12-19
+author: tools/bill_scan.py
+requested_by: Cole
+evidence: [MEASURED]
+sources: [https://www.govinfo.gov/content/pkg/BILLS-119hr1enr/xml/BILLS-119hr1enr.xml]
+note: HR 1 enr (Enrolled Bill) compared with HR 1 pcs (Placed on Calendar Senate)
+---
+
+# HR 1 enr (Enrolled Bill) compared with HR 1 pcs (Placed on Calendar Senate)
+
+Units are paired by section number and heading, then by heading alone, then by identical text, so renumbered sections are followed. A section whose heading and text both changed shows as one removal and one addition.
+
+203 added, 227 removed, 105 changed, 2 unchanged (95 renumbered).
+
+## Added in HR 1 enr (Enrolled Bill)
+
+- [u0002](text/part-001.md#u0002) 10101. Re-evaluation of thrifty food plan (559 words)
+- [u0003](text/part-001.md#u0003) 10102. Modifications to SNAP work requirements for able-bodied adults (705 words) · definition_carveout:2;override:2
+- [u0008](text/part-001.md#u0008) 10107. National education and obesity prevention grant program (44 words)
+- [u0010](text/part-002.md#u0010) 10201. Rescission of amounts for forestry (56 words) · sunset_or_repeal:1
+- [u0011](text/part-002.md#u0011) 10301. Effective reference price; reference price (259 words)
+- [u0012](text/part-002.md#u0012) 10302. Base acres (1205 words)
+- [u0013](text/part-002.md#u0013) 10303. Producer election (285 words)
+- [u0014](text/part-002.md#u0014) 10304. Price loss coverage (114 words)
+- [u0015](text/part-002.md#u0015) 10305. Agriculture risk coverage (181 words)
+- [u0016](text/part-002.md#u0016) 10306. Equitable treatment of certain entities (367 words)
+- [u0017](text/part-002.md#u0017) 10307. Payment limitations (122 words)
+- [u0018](text/part-002.md#u0018) 10308. Adjusted gross income limitation (227 words) · override:1
+- [u0019](text/part-002.md#u0019) 10309. Marketing loans (689 words)
+- [u0020](text/part-002.md#u0020) 10310. Repayment of marketing loans (658 words)
+- [u0021](text/part-002.md#u0021) 10311. Economic adjustment assistance for textile mills (74 words)
+- [u0022](text/part-002.md#u0022) 10312. Sugar program updates (1270 words) · named_beneficiary:2
+- [u0023](text/part-003.md#u0023) 10313. Dairy policy updates (408 words)
+- [u0024](text/part-003.md#u0024) 10314. Implementation (201 words)
+- [u0025](text/part-003.md#u0025) 10401. Supplemental agricultural disaster assistance (940 words)
+- [u0026](text/part-003.md#u0026) 10501. Beginning farmer and rancher benefit (257 words)
+- [u0027](text/part-003.md#u0027) 10502. Area-based crop insurance coverage and affordability (141 words)
+- [u0028](text/part-003.md#u0028) 10503. Administrative and operating expense adjustments (636 words) · definition_carveout:1
+- [u0029](text/part-003.md#u0029) 10504. Premium support (67 words)
+- [u0030](text/part-003.md#u0030) 10505. Program compliance and integrity (59 words)
+- [u0031](text/part-003.md#u0031) 10506. Reviews, compliance, and integrity (51 words)
+- [u0032](text/part-003.md#u0032) 10507. Poultry insurance pilot program (201 words) · named_beneficiary:1
+- [u0035](text/part-003.md#u0035) 10603. Nutrition (23 words)
+- [u0049](text/part-004.md#u0049) 20010. Enhancement of Department of Defense resources for improving the readiness of the Department of Defense (290 words)
+- [u0053](text/part-004.md#u0053) 30001. Funding cap for the Bureau of Consumer Financial Protection (31 words)
+- [u0054](text/part-004.md#u0054) 30002. Rescission of funds for Green and Resilient Retrofit Program for Multifamily Housing (54 words) · sunset_or_repeal:1
+- [u0055](text/part-004.md#u0055) 30003. Securities and Exchange Commission Reserve Fund (281 words)
+- [u0056](text/part-004.md#u0056) 30004. Appropriations for Defense Production Act (45 words)
+- [u0057](text/part-005.md#u0057) 40001. Coast Guard mission readiness (719 words)
+- [u0058](text/part-005.md#u0058) 40002. Spectrum auctions (916 words) · definition_carveout:1;override:2
+- [u0059](text/part-005.md#u0059) 40003. Air traffic control improvements (438 words)
+- [u0060](text/part-005.md#u0060) 40004. Space launch and reentry licensing and permitting user fees (441 words)
+- [u0061](text/part-005.md#u0061) 40005. Mars missions, Artemis missions, and Moon to Mars program (1169 words)
+- [u0062](text/part-005.md#u0062) 40006. Corporate average fuel economy civil penalties (124 words) · zeroed_out:2
+- [u0063](text/part-005.md#u0063) 40007. Payments for lease of Metropolitan Washington Airports (123 words)
+- [u0064](text/part-005.md#u0064) 40008. Rescission of certain amounts for the National Oceanic and Atmospheric Administration (39 words) · sunset_or_repeal:1
+- [u0065](text/part-005.md#u0065) 40009. Reduction in annual transfers to Travel Promotion Fund (29 words)
+- [u0066](text/part-005.md#u0066) 40010. Treatment of unobligated funds for alternative fuel and low-emission aviation technology (41 words) · environment:1;sunset_or_repeal:1
+- [u0067](text/part-005.md#u0067) 40011. Rescission of amounts appropriated to Public Wireless Supply Chain Innovation Fund (39 words) · sunset_or_repeal:1
+- [u0068](text/part-005.md#u0068) 50101. Onshore oil and gas leasing (1134 words) · environment:20;sunset_or_repeal:2
+- [u0069](text/part-006.md#u0069) 50102. Offshore oil and gas leasing (1162 words) · environment:29;sunset_or_repeal:1
+- [u0070](text/part-006.md#u0070) 50103. Royalties on extracted methane (16 words) · sunset_or_repeal:1
+- [u0071](text/part-006.md#u0071) 50104. Alaska oil and gas leasing (502 words) · environment:19
+- [u0072](text/part-006.md#u0072) 50105. National Petroleum Reserve–Alaska (511 words) · environment:19
+- [u0075](text/part-006.md#u0075) 50203. Leases for known recoverable coal resources (164 words) · definition_carveout:1;environment:4
+- [u0076](text/part-006.md#u0076) 50204. Authorization to mine Federal coal (140 words) · environment:8
+- [u0077](text/part-006.md#u0077) 50301. Timber sales and long-term contracting for the Forest Service and the Bureau of Land Management (700 words) · definition_carveout:1;environment:15
+- [u0078](text/part-006.md#u0078) 50302. Renewable energy fees on Federal land (953 words) · definition_carveout:1;environment:10
+- [u0081](text/part-006.md#u0081) 50305. Celebrating America's 250th anniversary (72 words)
+- [u0083](text/part-006.md#u0083) 50402. Repeals; rescissions (150 words) · sunset_or_repeal:3
+- [u0084](text/part-006.md#u0084) 50403. Energy dominance financing (303 words)
+- [u0085](text/part-007.md#u0085) 50404. Transformational artificial intelligence models (267 words)
+- [u0086](text/part-007.md#u0086) 50501. Water conveyance and surface water storage enhancement (188 words)
+- [u0087](text/part-007.md#u0087) 60001. Rescission of funding for clean heavy-duty vehicles (30 words) · environment:1;sunset_or_repeal:1
+- [u0088](text/part-007.md#u0088) 60002. Repeal of Greenhouse Gas Reduction Fund (48 words) · environment:1;sunset_or_repeal:2
+- [u0089](text/part-007.md#u0089) 60003. Rescission of funding for diesel emissions reductions (29 words) · environment:1;sunset_or_repeal:1
+- [u0090](text/part-007.md#u0090) 60004. Rescission of funding to address air pollution (29 words) · sunset_or_repeal:1
+- [u0091](text/part-007.md#u0091) 60005. Rescission of funding to address air pollution at schools (31 words) · sunset_or_repeal:1
+- [u0092](text/part-007.md#u0092) 60006. Rescission of funding for the low emissions electricity program (32 words) · environment:2;sunset_or_repeal:1
+- [u0093](text/part-007.md#u0093) 60007. Rescission of funding for section 211(o) of the Clean Air Act (33 words) · environment:1;sunset_or_repeal:1
+- [u0094](text/part-007.md#u0094) 60008. Rescission of funding for implementation of the American Innovation and Manufacturing Act (34 words) · sunset_or_repeal:1
+- [u0095](text/part-007.md#u0095) 60009. Rescission of funding for enforcement technology and public information (31 words) · sunset_or_repeal:1
+- [u0096](text/part-007.md#u0096) 60010. Rescission of funding for greenhouse gas corporate reporting (30 words) · sunset_or_repeal:1
+- [u0097](text/part-007.md#u0097) 60011. Rescission of funding for environmental product declaration assistance (34 words) · sunset_or_repeal:1
+- [u0098](text/part-007.md#u0098) 60012. Rescission of funding for methane emissions and waste reduction incentive program for petroleum and natural gas systems (71 words) · environment:3;sunset_or_repeal:1
+- [u0099](text/part-007.md#u0099) 60013. Rescission of funding for greenhouse gas air pollution plans and implementation grants (35 words) · environment:1;sunset_or_repeal:1
+- [u0100](text/part-007.md#u0100) 60014. Rescission of funding for environmental protection agency efficient, accurate, and timely reviews (34 words) · sunset_or_repeal:1
+- [u0101](text/part-007.md#u0101) 60015. Rescission of funding for low-embodied carbon labeling for construction materials (36 words) · sunset_or_repeal:1
+- [u0102](text/part-007.md#u0102) 60016. Rescission of funding for environmental and climate justice block grants (33 words) · environment:1;sunset_or_repeal:1
+- [u0103](text/part-007.md#u0103) 60017. Rescission of funding for ESA recovery plans (29 words) · sunset_or_repeal:1
+- [u0104](text/part-007.md#u0104) 60018. Rescission of funding for environmental and climate data collection (31 words) · sunset_or_repeal:1
+- [u0105](text/part-007.md#u0105) 60019. Rescission of neighborhood access and equity grant program (29 words) · sunset_or_repeal:1
+- [u0106](text/part-007.md#u0106) 60020. Rescission of funding for Federal building assistance (29 words) · sunset_or_repeal:1
+- [u0107](text/part-007.md#u0107) 60021. Rescission of funding for low-carbon materials for Federal buildings (31 words) · sunset_or_repeal:1
+- [u0108](text/part-007.md#u0108) 60022. Rescission of funding for GSA emerging and sustainable technologies (31 words) · sunset_or_repeal:1
+- [u0109](text/part-007.md#u0109) 60023. Rescission of environmental review implementation funds (27 words) · environment:1;sunset_or_repeal:1
+- [u0110](text/part-007.md#u0110) 60024. Rescission of low-carbon transportation materials grants (27 words) · sunset_or_repeal:1
+- [u0114](text/part-007.md#u0114) 70101. Extension and enhancement of reduced rates (101 words)
+- [u0115](text/part-007.md#u0115) 70102. Extension and enhancement of increased standard deduction (130 words)
+- [u0116](text/part-007.md#u0116) 70103. Termination of deduction for personal exemptions other than temporary senior deduction (435 words) · override:1
+- [u0117](text/part-007.md#u0117) 70104. Extension and enhancement of increased child tax credit (485 words) · override:1
+- [u0118](text/part-007.md#u0118) 70105. Extension and enhancement of deduction for qualified business income (394 words) · override:1
+- [u0119](text/part-007.md#u0119) 70106. Extension and enhancement of increased estate and gift tax exemption amounts (90 words)
+- [u0120](text/part-007.md#u0120) 70107. Extension of increased alternative minimum tax exemption amounts and modification of phaseout thresholds (195 words)
+- [u0121](text/part-007.md#u0121) 70108. Extension and modification of limitation on deduction for qualified residence interest (138 words) · override:1
+- [u0122](text/part-007.md#u0122) 70109. Extension and modification of limitation on casualty loss deduction (277 words)
+- [u0123](text/part-007.md#u0123) 70110. Termination of miscellaneous itemized deductions other than educator expenses (248 words) · override:2
+- [u0125](text/part-007.md#u0125) 70112. Extension and modification of qualified transportation fringe benefits (156 words)
+- [u0126](text/part-007.md#u0126) 70113. Extension and modification of limitation on deduction and exclusion for moving expenses (299 words)
+- [u0127](text/part-008.md#u0127) 70114. Extension and modification of limitation on wagering losses (132 words)
+- [u0128](text/part-008.md#u0128) 70115. Extension and enhancement of increased limitation on contributions to ABLE accounts (97 words)
+- [u0129](text/part-008.md#u0129) 70116. Extension and enhancement of savers credit allowed for ABLE contributions (274 words) · sunset_or_repeal:1
+- [u0132](text/part-008.md#u0132) 70119. Extension and modification of exclusion from gross income of student loans discharged on account of death or disability (354 words) · definition_carveout:1;override:1
+- [u0137](text/part-009.md#u0137) 70204. Trump accounts and contribution pilot program (3905 words) · definition_carveout:4;override:12
+- [u0138](text/part-009.md#u0138) 70301. Full expensing for certain business property (592 words)
+- [u0139](text/part-010.md#u0139) 70302. Full expensing of domestic research and experimental expenditures (2200 words) · environment:1;override:6
+- [u0140](text/part-010.md#u0140) 70303. Modification of limitation on business interest (179 words)
+- [u0142](text/part-010.md#u0142) 70305. Exceptions from limitations on deduction for business meals (196 words)
+- [u0145](text/part-010.md#u0145) 70308. Enhancement of advanced manufacturing investment credit (42 words)
+- [u0146](text/part-010.md#u0146) 70309. Spaceports are treated like airports under exempt facility bond rules (462 words) · override:1
+- [u0147](text/part-010.md#u0147) 70311. Modifications related to foreign tax credit limitation (242 words)
+- [u0148](text/part-010.md#u0148) 70312. Modifications to determination of deemed paid credit for taxes properly attributable to tested income (254 words)
+- [u0149](text/part-011.md#u0149) 70313. Sourcing certain income from the sale of inventory produced in the United States (213 words)
+- [u0150](text/part-011.md#u0150) 70321. Modification of deduction for foreign-derived deduction eligible income and net CFC tested income (70 words)
+- [u0151](text/part-011.md#u0151) 70322. Determination of deduction eligible income (243 words)
+- [u0152](text/part-011.md#u0152) 70323. Rules related to deemed intangible income (522 words)
+- [u0153](text/part-011.md#u0153) 70331. Extension and modification of base erosion minimum tax amount (221 words)
+- [u0154](text/part-011.md#u0154) 70341. Coordination of business interest limitation with interest capitalization provisions (396 words) · definition_carveout:1;override:1
+- [u0155](text/part-011.md#u0155) 70342. Definition of adjusted taxable income for business interest limitation (97 words)
+- [u0156](text/part-011.md#u0156) 70351. Permanent extension of look-thru rule for related controlled foreign corporations (47 words)
+- [u0157](text/part-011.md#u0157) 70352. Repeal of election for 1-month deferral in determination of taxable year of specified foreign corporations (241 words)
+- [u0158](text/part-011.md#u0158) 70353. Restoration of limitation on downward attribution of stock ownership in applying constructive ownership rules (740 words) · override:2
+- [u0159](text/part-011.md#u0159) 70354. Modifications to pro rata share rules (778 words)
+- [u0163](text/part-011.md#u0163) 70404. Enhancement of the dependent care assistance program (42 words)
+- [u0164](text/part-011.md#u0164) 70405. Enhancement of child and dependent care tax credit (137 words)
+- [u0165](text/part-012.md#u0165) 70411. Tax credit for contributions of individuals to scholarship granting organizations (1355 words) · definition_carveout:1;override:1
+- [u0166](text/part-012.md#u0166) 70412. Exclusion for employer payments of student loans (168 words)
+- [u0167](text/part-012.md#u0167) 70413. Additional expenses treated as qualified higher education expenses for purposes of 529 accounts (273 words)
+- [u0171](text/part-013.md#u0171) 70421. Permanent renewal and enhancement of opportunity zones (4409 words) · sunset_or_repeal:6
+- [u0172](text/part-013.md#u0172) 70422. Permanent enhancement of low-income housing tax credit (370 words) · override:1
+- [u0173](text/part-013.md#u0173) 70423. Permanent extension of new markets tax credit (150 words)
+- [u0174](text/part-013.md#u0174) 70424. Permanent and expanded reinstatement of partial deduction for charitable contributions of individuals who do not elect to itemize (61 words)
+- [u0175](text/part-013.md#u0175) 70425. 0.5 percent floor on deduction of contributions made by individuals (667 words) · override:3
+- [u0177](text/part-014.md#u0177) 70427. Permanent increase in limitation on cover over of tax on distilled spirits (54 words)
+- [u0178](text/part-014.md#u0178) 70428. Nonprofit community development activities in remote native villages (360 words) · override:1
+- [u0179](text/part-014.md#u0179) 70429. Adjustment of charitable deduction for certain expenses incurred in support of Native Alaskan subsistence whaling (55 words)
+- [u0180](text/part-014.md#u0180) 70430. Exception to percentage of completion method of accounting for certain residential construction contracts (171 words)
+- [u0181](text/part-014.md#u0181) 70431. Expansion of qualified small business stock gain exclusion (1152 words) · definition_carveout:1
+- [u0186](text/part-014.md#u0186) 70436. Reduction of transfer and manufacturing taxes for certain devices (205 words) · zeroed_out:2
+- [u0187](text/part-014.md#u0187) 70437. Treatment of capital gains from the sale of certain farmland property (1137 words) · override:4
+- [u0196](text/part-015.md#u0196) 70507. Termination of energy efficient commercial buildings deduction (42 words) · override:1
+- [u0198](text/part-015.md#u0198) 70509. Termination of cost recovery for energy property (65 words)
+- [u0199](text/part-015.md#u0199) 70510. Modifications of zero-emission nuclear power production credit (147 words) · environment:1;override:1
+- [u0201](text/part-016.md#u0201) 70512. Termination and restrictions on clean electricity production credit (6371 words) · definition_carveout:1;environment:4;liability_shield:4;override:13
+- [u0202](text/part-017.md#u0202) 70513. Termination and restrictions on clean electricity investment credit (1554 words) · definition_carveout:2;override:9;zeroed_out:1
+- [u0204](text/part-017.md#u0204) 70515. Restriction on the extension of advanced energy project credit program (49 words)
+- [u0207](text/part-017.md#u0207) 70523. Intangible drilling and development costs taken into account for purposes of computing adjusted financial statement income (196 words)
+- [u0208](text/part-017.md#u0208) 70524. Income from hydrogen storage, carbon capture, advanced nuclear, hydropower, and geothermal energy added to qualifying income of certain publicly traded partnerships (301 words) · override:2
+- [u0209](text/part-017.md#u0209) 70525. Allow for payments to certain individuals who dye fuel (419 words) · override:1
+- [u0211](text/part-017.md#u0211) 70601. Modification and extension of limitation on excess business losses of noncorporate taxpayers (123 words)
+- [u0214](text/part-018.md#u0214) 70604. Excise tax on certain remittance transfers (495 words) · override:2
+- [u0215](text/part-018.md#u0215) 70605. Enforcement provisions with respect to COVID-related employee retention credits (1145 words) · definition_carveout:1;override:1
+- [u0217](text/part-018.md#u0217) 70607. Task force on the replacement of Direct File (196 words)
+- [u0220](text/part-018.md#u0220) 71103. Reducing duplicate enrollment under the Medicaid and CHIP programs (1117 words) · override:8
+- [u0221](text/part-018.md#u0221) 71104. Ensuring deceased individuals do not remain enrolled (441 words) · override:5
+- [u0222](text/part-018.md#u0222) 71105. Ensuring deceased providers do not remain enrolled (126 words)
+- [u0223](text/part-018.md#u0223) 71106. Payment reduction related to certain erroneous excess payments under Medicaid (283 words) · override:2
+- [u0224](text/part-018.md#u0224) 71107. Eligibility redeterminations (297 words) · override:3
+- [u0226](text/part-018.md#u0226) 71109. Alien Medicaid eligibility (351 words)
+- [u0227](text/part-019.md#u0227) 71110. Expansion FMAP for emergency Medicaid (147 words)
+- [u0229](text/part-019.md#u0229) 71112. Reducing State Medicaid costs (559 words) · override:1
+- [u0231](text/part-019.md#u0231) 71114. Sunsetting increased FMAP incentive (76 words)
+- [u0232](text/part-019.md#u0232) 71115. Provider taxes (732 words) · liability_shield:4;override:1
+- [u0233](text/part-019.md#u0233) 71116. State directed payments (856 words) · override:3
+- [u0238](text/part-020.md#u0238) 71121. Making certain adjustments to coverage of home or community-based services under Medicaid (1072 words) · override:20
+- [u0240](text/part-020.md#u0240) 71202. Temporary payment increase under the medicare physician fee schedule to account for exceptional circumstances (171 words)
+- [u0244](text/part-021.md#u0244) 71303. Requiring verification of eligibility for premium tax credit (603 words) · definition_carveout:3;override:2
+- [u0247](text/part-021.md#u0247) 71306. Permanent extension of safe harbor for absence of deductible for telehealth services (111 words) · liability_shield:2
+- [u0250](text/part-021.md#u0250) 71401. Rural Health Transformation Program (2137 words) · override:1
+- [u0252](text/part-021.md#u0252) 73001. Ending unemployment payments to jobless millionaires (339 words)
+- [u0253](text/part-021.md#u0253) 80001. Exemption of certain assets (168 words)
+- [u0254](text/part-022.md#u0254) 81001. Establishment of loan limits for graduate and professional students and parent borrowers; termination of graduate and professional PLUS loans (1303 words) · override:3
+- [u0263](text/part-023.md#u0263) 83004. Federal Pell Grant exclusion relating to other grant aid (97 words)
+- [u0264](text/part-023.md#u0264) 84001. Ineligibility based on low earning outcomes (959 words)
+- [u0265](text/part-023.md#u0265) 85001. Delay of rule relating to borrower defense to repayment (162 words)
+- [u0266](text/part-023.md#u0266) 85002. Delay of rule relating to closed school discharges (171 words)
+- [u0267](text/part-023.md#u0267) 86001. Garden of Heroes (95 words)
+- [u0268](text/part-023.md#u0268) 87001. Potential sponsor vetting for unaccompanied alien children appropriation (455 words)
+- [u0269](text/part-023.md#u0269) 90001. Border infrastructure and wall system (123 words)
+- [u0270](text/part-023.md#u0270) 90002. U.S. Customs and Border Protection personnel, fleet vehicles, and facilities (209 words) · funding_rider:1
+- [u0271](text/part-023.md#u0271) 90003. Detention capacity (208 words)
+- [u0272](text/part-023.md#u0272) 90004. Border security, technology, and screening (353 words) · funding_rider:1;surveillance:1
+- [u0273](text/part-023.md#u0273) 90005. State and local assistance (681 words) · funding_rider:1
+- [u0274](text/part-023.md#u0274) 90006. Presidential residence protection (253 words)
+- [u0275](text/part-023.md#u0275) 90007. Department of Homeland Security appropriations for border support (71 words)
+- [u0276](text/part-024.md#u0276) 90101. FEHB improvements (618 words) · override:1
+- [u0277](text/part-024.md#u0277) 90102. Pandemic Response Accountability Committee (155 words)
+- [u0278](text/part-024.md#u0278) 90103. Appropriation for the Office of Management and Budget (59 words)
+- [u0282](text/part-024.md#u0282) 100004. Immigration parole fee (761 words) · override:3
+- [u0287](text/part-024.md#u0287) 100009. Annual asylum fee (251 words) · override:2
+- [u0289](text/part-024.md#u0289) 100011. Fee relating to renewal or extension of employment authorization for asylum applicants (278 words) · override:2
+- [u0291](text/part-025.md#u0291) 100013. Fees relating to applications for adjustment of status (3277 words) · override:5
+- [u0292](text/part-025.md#u0292) 100014. Electronic System for Travel Authorization fee (204 words)
+- [u0293](text/part-025.md#u0293) 100015. Electronic Visa Update System fee (468 words) · override:2
+- [u0295](text/part-025.md#u0295) 100017. Inadmissible alien apprehension fee (324 words)
+- [u0297](text/part-025.md#u0297) 100051. Appropriation for the Department of Homeland Security (759 words)
+- [u0298](text/part-026.md#u0298) 100052. Appropriation for U.S. Immigration and Customs Enforcement (671 words) · sunset_or_repeal:1
+- [u0299](text/part-026.md#u0299) 100053. Appropriation for Federal Law Enforcement Training Centers (150 words)
+- [u0300](text/part-026.md#u0300) 100054. Appropriation for the Department of Justice (889 words) · funding_rider:1
+- [u0301](text/part-026.md#u0301) 100055. Bridging Immigration-related Deficits Experienced Nationwide Reimbursement Fund (382 words)
+- [u0302](text/part-026.md#u0302) 100056. Appropriation for the Bureau of Prisons (144 words)
+- [u0303](text/part-026.md#u0303) 100057. Appropriation for the United States Secret Service (322 words) · sunset_or_repeal:1
+- [u0304](text/part-026.md#u0304) 100101. Appropriation to the Administrative Office of the United States Courts (159 words)
+- [u0305](text/part-026.md#u0305) 100102. Appropriation to the Federal Judicial Center (142 words)
+- [u0306](text/part-026.md#u0306) 100201. Extension of fund (51 words)
+- [u0307](text/part-026.md#u0307) 100202. Claims relating to atmospheric testing (725 words)
+- [u0308](text/part-026.md#u0308) 100203. Claims relating to uranium mining (686 words) · environment:2
+- [u0309](text/part-026.md#u0309) 100204. Claims relating to Manhattan Project waste (1056 words)
+- [u0310](text/part-026.md#u0310) 100205. Limitations on claims (42 words)
+
+## Removed since HR 1 pcs (Placed on Calendar Senate)
+
+- 1. Short title (15 words)
+- 10001. Thrifty food plan (605 words)
+- 10002. Able bodied adults without dependents work requirements (193 words) · override:1;sunset_or_repeal:2
+- 10003. Able bodied adults without dependents waivers (121 words) · override:1
+- 10008. General work requirement age (94 words)
+- 10009. National Accuracy Clearinghouse (108 words)
+- 10010. Quality control zero tolerance (78 words) · zeroed_out:1
+- 10011. National education and obesity prevention grant program repealer (30 words)
+- 10013. Emergency food assistance (25 words)
+- 10101. Safety net (8357 words) · definition_carveout:1;named_beneficiary:3;override:1
+- 10105. Secure rural schools; forestry (974 words) · override:2;sunset_or_repeal:2
+- 20010. Enhancement of Department of Defense resources for improving the readiness of the Armed Forces (238 words)
+- 20014. Plan required (165 words)
+- 20015. Limitation on availability of funds (38 words)
+- 30001. Student eligibility (291 words)
+- 30002. Amount of need; cost of attendance; median cost of college (767 words) · definition_carveout:1
+- 30011. Loan Limits (2001 words) · override:3
+- 30041. Agreements with institutions (2181 words) · override:2
+- 30042. Campus-based aid programs (2569 words)
+- 30051. Regulatory relief (293 words)
+- 30061. Limitation on authority of the Secretary to propose or issue regulations and executive actions (374 words)
+- 41001. Rescissions relating to certain Inflation Reduction Act programs (281 words) · sunset_or_repeal:9
+- 41002. Natural gas exports and imports (143 words)
+- 41003. Funding for Department of Energy loan guarantee expenses (62 words) · environment:1
+- 41004. Expedited permitting (899 words) · judicial_review:3
+- 41005. De-risking Compensation Program (1426 words) · environment:2
+- 42101. Repeal and rescission relating to clean heavy-duty vehicles (60 words) · environment:2;sunset_or_repeal:2
+- 42102. Repeal and rescission relating to grants to reduce air pollution at ports (64 words) · environment:2;sunset_or_repeal:2
+- 42103. Repeal and rescission relating to Greenhouse Gas Reduction Fund (61 words) · environment:2;sunset_or_repeal:2
+- 42104. Repeal and rescission relating to diesel emissions reductions (52 words) · environment:1;sunset_or_repeal:2
+- 42105. Repeal and rescission relating to funding to address air pollution (54 words) · sunset_or_repeal:2
+- 42106. Repeal and rescission relating to funding to address air pollution at schools (56 words) · sunset_or_repeal:2
+- 42107. Repeal and rescission relating to low emissions electricity program (61 words) · environment:3;sunset_or_repeal:2
+- 42108. Repeal and rescission relating to funding for section 211(o) of the Clean Air Act (58 words) · environment:1;sunset_or_repeal:2
+- 42109. Repeal and rescission relating to funding for implementation of the American Innovation and Manufacturing Act (59 words) · sunset_or_repeal:2
+- 42110. Repeal and rescission relating to funding for enforcement technology and public information (56 words) · sunset_or_repeal:2
+- 42111. Repeal and rescission relating to greenhouse gas corporate reporting (53 words) · sunset_or_repeal:2
+- 42112. Repeal and rescission relating to environmental product declaration assistance (61 words) · sunset_or_repeal:2
+- 42113. Repeal of funding for methane emissions and waste reduction incentive program for petroleum and natural gas systems (182 words) · environment:3;sunset_or_repeal:1
+- 42114. Repeal and rescission relating to greenhouse gas air pollution plans and implementation grants (65 words) · environment:2;sunset_or_repeal:2
+- 42115. Repeal and rescission relating to Environmental Protection Agency efficient, accurate, and timely reviews (57 words) · sunset_or_repeal:2
+- 42116. Repeal and rescission relating to low-embodied carbon labeling for construction materials (63 words) · sunset_or_repeal:2
+- 42117. Repeal and rescission relating to environmental and climate justice block grants (63 words) · environment:2;sunset_or_repeal:2
+- 42201. Repeal of EPA rules relating to greenhouse gas and multi-pollutant emissions standards (70 words) · environment:3;sunset_or_repeal:1
+- 42301. Repeal of NHTSA rules relating to CAFE standards (90 words) · sunset_or_repeal:1
+- 43101. Identification and auction of spectrum (550 words) · definition_carveout:1
+- 43201. Artificial intelligence and information technology modernization initiative (613 words) · preemption:1
+- 44103. Ensuring appropriate address verification under the Medicaid and CHIP programs (1104 words) · override:7
+- 44104. Modifying certain State requirements for ensuring deceased individuals do not remain enrolled (444 words) · override:5
+- 44105. Medicaid provider screening requirements (171 words) · override:2
+- 44106. Additional Medicaid provider screening requirements (115 words)
+- 44107. Removing good faith waiver for payment reduction related to certain erroneous excess payments under Medicaid (333 words) · override:3
+- 44108. Increasing frequency of eligibility redeterminations for certain individuals (142 words) · override:2
+- 44110. Prohibiting Federal financial participation under Medicaid and CHIP for individuals without verified citizenship, nationality, or satisfactory immigration status (792 words)
+- 44111. Reducing expansion FMAP for certain States providing payments for health care furnished to certain individuals (546 words) · definition_carveout:1;override:1
+- 44122. Modifying retroactive coverage under the Medicaid and CHIP programs (309 words) · override:1
+- 44123. Ensuring accurate payments to pharmacies under Medicaid (1862 words) · definition_carveout:1;override:3;preemption:1
+- 44124. Preventing the use of abusive spread pricing in Medicaid (1318 words) · override:2
+- 44125. Prohibiting Federal Medicaid and CHIP funding for gender transition procedures (735 words) · override:2
+- 44131. Sunsetting eligibility for increased FMAP for new expansion States (81 words)
+- 44132. Moratorium on new or increased provider taxes (241 words)
+- 44133. Revising payments for certain State directed payments (625 words) · override:2
+- 44201. Addressing waste, fraud, and abuse in the ACA Exchanges (3587 words) · definition_carveout:1;override:2;zeroed_out:1
+- 44202. Funding cost sharing reduction payments (154 words) · override:1
+- 44302. Streamlined enrollment process for eligible out-of-state providers under Medicaid and CHIP (555 words) · override:8
+- 44303. Delaying DSH reductions (117 words)
+- 44304. Modifying update to the conversion factor under the physician fee schedule under the Medicare program (147 words)
+- 44305. Modernizing and Ensuring PBM Accountability (4334 words) · override:1;secrecy:1
+- 50001. Green and resilient retrofit program for multifamily family housing (37 words) · sunset_or_repeal:1
+- 50002. Public Company Accounting Oversight Board (452 words) · named_beneficiary:2
+- 50003. Bureau of Consumer Financial Protection (109 words)
+- 50004. Consumer Financial Civil Penalty Fund (113 words)
+- 50005. Financial Research Fund (166 words)
+- 60001. Border barrier system construction, invasive species, and border security facilities improvements (153 words)
+- 60002. U.S. Customs and Border Protection personnel and fleet vehicles (379 words) · funding_rider:1
+- 60003. U.S. Customs and Border Protection technology, vetting activities, and other efforts to enhance border security (482 words) · funding_rider:1;surveillance:1
+- 60004. State border security reimbursement (184 words)
+- 60005. State and local law enforcement presidential residence protection (222 words)
+- 60006. State homeland security grant program (181 words)
+- 70004. Parole fee (783 words) · override:2
+- 70007. Unaccompanied alien child sponsor fee (500 words) · override:2
+- 70010. Yearly asylum fee (226 words) · override:2
+- 70011. Fee for continuances granted in immigration court proceedings (259 words) · override:2
+- 70013. Fee relating to termination, renewal, and extension of employment authorization for asylum applicants (308 words) · override:2
+- 70015. Diversity immigrant visa fees (538 words) · override:2
+- 70016. EOIR fees (3077 words) · override:7
+- 70017. ESTA fee (296 words)
+- 70018. Immigration user fees (330 words) · override:3
+- 70019. EVUS fee (332 words) · override:2
+- 70020. Fee for sponsor of unaccompanied alien child who fails to appear in immigration court (362 words) · override:2;sunset_or_repeal:1
+- 70022. Customs and Border Protection inadmissible alien apprehension fee (237 words) · override:2
+- 70100. Executive Office for Immigration Review (91 words)
+- 70101. Adult alien detention capacity and family residential centers (245 words)
+- 70102. Retention and signing bonuses for U.S. Immigration and Customs Enforcement personnel (249 words) · sunset_or_repeal:1
+- 70103. Hiring of additional U.S. Immigration and Customs Enforcement personnel (145 words)
+- 70104. U.S. Immigration and Customs Enforcement hiring capability (106 words)
+- 70105. Transportation and removal operations (77 words)
+- 70106. Information technology investments (86 words)
+- 70107. Facilities upgrades (77 words)
+- 70108. Fleet modernization (77 words)
+- 70109. Promoting family unity (136 words)
+- 70110. Funding section 287(g) of the Immigration and Nationality Act (91 words)
+- 70111. Compensation for incarceration of criminal aliens (402 words)
+- 70112. Office of the Principal Legal Advisor (94 words)
+- 70113. Return of aliens arriving from contiguous territory (87 words)
+- 70114. State and local participation in homeland security efforts (109 words)
+- 70115. Unaccompanied alien children capacity (104 words)
+- 70116. Department of Homeland Security checks for unaccompanied alien children (141 words)
+- 70117. Department of Health and Human Services checks for unaccompanied alien children (169 words)
+- 70118. Information about sponsors and adult residents of sponsor households (298 words)
+- 70119. Repatriation of unaccompanied alien children (290 words)
+- 70120. United States Secret Service (81 words)
+- 70121. Combating drug trafficking and illegal drug use (84 words)
+- 70122. Investigating and prosecuting immigration related matters (123 words)
+- 70123. Expedited removal for criminal aliens (115 words)
+- 70124. Removal of certain criminal aliens without further hearing (113 words)
+- 70200. Review of agency rulemaking (192 words) · definition_carveout:1
+- 70300. Limitation on donations made pursuant to settlement agreements to which the United States is a party (284 words)
+- 70301. Solicitation of orders defined (82 words)
+- 70302. Restriction on enforcement (61 words)
+- 80101. Onshore oil and gas lease sales (852 words) · environment:19
+- 80102. Noncompetitive leasing (1843 words) · environment:18
+- 80103. Permit fees (340 words) · environment:3
+- 80104. Permitting fee for non-Federal land (699 words) · environment:9
+- 80105. Reinstate reasonable royalty rates (446 words) · environment:2
+- 80111. Geothermal leasing (130 words) · environment:2
+- 80112. Geothermal royalties (78 words)
+- 80121. Coastal plain oil and gas leasing (1439 words) · environment:34;judicial_review:1;override:1
+- 80142. Future coal leasing (34 words) · environment:2;sunset_or_repeal:1
+- 80144. Authorization to mine Federal minerals (183 words) · environment:8;named_beneficiary:1
+- 80152. Rescission relating to environmental and climate data collection (26 words) · sunset_or_repeal:1
+- 80161. Protest fees (276 words) · environment:1
+- 80171. Mandatory offshore oil and gas lease sales (1970 words) · definition_carveout:1;environment:78
+- 80172. Offshore commingling (62 words)
+- 80173. Limitations on amount of distributed qualified outer Continental Shelf revenues (80 words)
+- 80181. Renewable energy fees on Federal lands (935 words) · environment:6;sunset_or_repeal:1
+- 80201. Rescission of funds for investing in coastal communities and climate resilience (30 words) · sunset_or_repeal:1
+- 80202. Rescission of funds for facilities of National Oceanic and Atmospheric Administration and national marine sanctuaries (34 words) · sunset_or_repeal:1
+- 80203. Surface water storage enhancement (146 words)
+- 80204. Water conveyance enhancement (91 words)
+- 80301. Rescission of Forest Service Funds (31 words) · sunset_or_repeal:2
+- 80303. Rescission of Bureau of Land Management and National Park Service Funds (30 words) · sunset_or_repeal:1
+- 80304. Rescission of National Park Service Funds (25 words) · sunset_or_repeal:1
+- 80305. Celebrating America’s 250th Anniversary (122 words)
+- 80306. Long-Term Contracts for the Forest Service (259 words) · environment:7
+- 80307. Long-Term Contracts for the Bureau of Land Management (293 words) · environment:4
+- 80308. Timber production for the Forest Service (362 words) · definition_carveout:1;environment:6
+- 80309. Timber Production for the Bureau of Land Management (233 words) · definition_carveout:1;environment:6
+- 90001. Elimination of the FERS annuity supplement for certain employees (128 words) · override:1
+- 90002. Election for at-will employment and lower FERS contributions for new Federal civil service hires (520 words) · definition_carveout:1
+- 90003. Filing fee for Merit Systems Protection Board claims and appeals (326 words)
+- 90004. FEHB protection (1196 words) · override:1
+- 100001. Coast Guard assets necessary to secure the maritime border and interdict migrants and drugs (1047 words) · override:1
+- 100002. Vessel tonnage duties (85 words)
+- 100003. Registration fee on motor vehicles (740 words) · definition_carveout:1
+- 100004. Deposit of registration fee on motor vehicles (34 words)
+- 100005. Motor carrier data (278 words)
+- 100006. IRA rescissions (323 words) · environment:2;sunset_or_repeal:7
+- 100007. Air traffic control staffing and modernization (243 words)
+- 110001. Extension of modification of rates (104 words)
+- 110002. Extension of increased standard deduction and temporary enhancement (189 words)
+- 110003. Termination of deduction for personal exemptions (56 words)
+- 110004. Extension of increased child tax credit and temporary enhancement (612 words) · override:1
+- 110005. Extension of deduction for qualified business income and permanent enhancement (484 words) · named_beneficiary:1;override:2
+- 110006. Extension of increased estate and gift tax exemption amounts and permanent enhancement (87 words)
+- 110007. Extension of increased alternative minimum tax exemption and phase-out thresholds (89 words)
+- 110008. Extension of limitation on deduction for qualified residence interest (80 words)
+- 110009. Extension of limitation on casualty loss deduction (60 words)
+- 110010. Termination of miscellaneous itemized deduction (56 words)
+- 110012. Termination of qualified bicycle commuting reimbursement exclusion (42 words)
+- 110013. Extension of limitation on exclusion and deduction for moving expenses (94 words)
+- 110014. Extension of limitation on wagering losses (40 words)
+- 110015. Extension of increased limitation on contributions to ABLE accounts and permanent enhancement (98 words)
+- 110016. Extension of savers credit allowed for ABLE contributions (231 words) · sunset_or_repeal:1
+- 110019. Extension of exclusion from gross income of student loans discharged on account of death or disability (378 words) · definition_carveout:1;override:1
+- 110103. Enhanced deduction for seniors (445 words) · override:2
+- 110109. Scholarship granting organizations (3031 words) · definition_carveout:1;liability_shield:1;override:4
+- 110110. Additional elementary, secondary, and home school expenses treated as qualified higher education expenses for purposes of 529 accounts (269 words)
+- 110112. Reinstatement of partial deduction for charitable contributions of individuals who do not elect to itemize (68 words)
+- 110113. Exclusion for certain employer payments of student loans under educational assistance programs made permanent and adjusted for inflation (178 words)
+- 110115. Trump accounts (2431 words) · override:8
+- 110116. Trump accounts contribution pilot program (834 words)
+- 110201. Treatment of health reimbursement arrangements integrated with individual market coverage (1361 words) · override:4
+- 110202. Participants in CHOICE arrangement eligible for purchase of Exchange insurance under cafeteria plan (90 words) · override:1
+- 110203. Employer credit for CHOICE arrangement (568 words) · override:1
+- 110204. Individuals entitled to part A of Medicare by reason of age allowed to contribute to health savings accounts (194 words)
+- 110207. On-site employee clinics (370 words)
+- 110208. Certain amounts paid for physical activity, fitness, and exercise treated as amounts paid for medical care (626 words) · definition_carveout:1
+- 110209. Allow both spouses to make catch-up contributions to the same health savings account (276 words) · override:1
+- 110210. FSA and HRA terminations or conversions to fund HSAs (608 words) · override:2
+- 110211. Special rule for certain medical expenses incurred before establishment of health savings account (132 words)
+- 110212. Contributions permitted if spouse has health flexible spending arrangement (151 words) · override:1
+- 110213. Increase in health savings account contribution limitation for certain individuals (353 words) · override:3
+- 110214. Regulations (38 words)
+- 111001. Extension of special depreciation allowance for certain property (494 words)
+- 111002. Deduction of domestic research and experimental expenditures (1544 words) · environment:1;override:6
+- 111003. Modified calculation of adjusted taxable income for purposes of business interest deduction (187 words)
+- 111004. Extension of deduction for foreign-derived intangible income and global intangible low-taxed income (69 words)
+- 111005. Extension of base erosion minimum tax amount (159 words)
+- 111006. Exception to denial of deduction for business meals (55 words)
+- 111102. Renewal and enhancement of opportunity zones (3873 words) · definition_carveout:1;override:3
+- 111108. Modifications to low-income housing credit (719 words) · override:1
+- 111109. Increased gross receipts threshold for small manufacturing businesses (345 words) · override:1
+- 111110. Global intangible low-taxed income determined without regard to certain income derived from services performed in the Virgin Islands (347 words) · override:1
+- 111201. Expanding the definition of rural emergency hospital under the Medicare program (892 words) · override:1
+- 112008. Restrictions on clean electricity production credit (1704 words) · definition_carveout:2;override:3
+- 112009. Restrictions on clean electricity investment credit (1120 words) · definition_carveout:2;override:1
+- 112010. Repeal of transferability of clean fuel production credit (38 words)
+- 112012. Restrictions on zero-emission nuclear power production credit (167 words) · environment:1
+- 112015. Phase-out of credit for certain energy property (399 words)
+- 112016. Income from hydrogen storage, carbon capture added to qualifying income of certain publicly traded partnerships treated as corporations (220 words) · override:1
+- 112017. Limitation on amortization of certain sports franchises (142 words)
+- 112022. Increase in rate of tax on net investment income of certain private foundations (384 words)
+- 112023. Certain purchases of employee-owned stock disregarded for purposes of foundation tax on excess business holdings (241 words) · override:3
+- 112024. Unrelated business taxable income increased by amount of certain fringe benefit expenses for which deduction is disallowed (299 words) · override:1
+- 112025. Exclusion of research income limited to publicly available research (46 words)
+- 112026. Limitation on excess business losses of noncorporate taxpayers (205 words)
+- 112028. Enforcement of remedies against unfair foreign taxes (2976 words) · definition_carveout:3;liability_shield:2;override:9
+- 112029. Modification of treatment of silencers (197 words) · zeroed_out:2
+- 112031. Limitation on drawback of taxes paid with respect to substituted merchandise (83 words)
+- 112104. Excise tax on remittance transfers (1432 words) · override:1
+- 112201. Requiring Exchange verification of eligibility for health plan (572 words) · definition_carveout:3
+- 112204. Implementing artificial intelligence tools for purposes of reducing and recouping improper payments under Medicare (440 words)
+- 112205. Earned income tax credit reforms (2060 words) · definition_carveout:1;override:1
+- 112206. Task force on the termination of Direct File (273 words)
+- 112207. Increase in penalties for unauthorized disclosures of taxpayer information (135 words)
+- 112208. Restriction on regulation of contingency fees with respect to tax returns, etc (55 words)
+
+## Changed
+
+- [u0001](text/part-001.md#u0001) 1. Table of contents (was 2. Table of contents): 3594 → 3375 words · environment:18;liability_shield:1;override:1
+- [u0004](text/part-001.md#u0004) 10103. Availability of standard utility allowances based on receipt of energy assistance (was 10004. Availability of standard utility allowances based on receipt of energy assistance): 105 → 94 words
+- [u0005](text/part-001.md#u0005) 10104. Restrictions on internet expenses (was 10005. Restrictions on internet expenses): 107 → 54 words
+- [u0006](text/part-001.md#u0006) 10105. Matching funds requirements (was 10006. Matching funds requirements): 372 → 519 words
+- [u0007](text/part-001.md#u0007) 10106. Administrative cost sharing (was 10007. Administrative cost sharing): 28 → 56 words
+- [u0009](text/part-002.md#u0009) 10108. Alien SNAP eligibility (was 10012. Alien SNAP eligibility): 372 → 258 words
+- [u0033](text/part-003.md#u0033) 10601. Conservation (was 10102. Conservation): 535 → 533 words · named_beneficiary:1;sunset_or_repeal:1
+- [u0034](text/part-003.md#u0034) 10602. Supplemental agricultural trade promotion program (was 10103. Supplemental Agricultural Trade Promotion program): 62 → 67 words · named_beneficiary:1
+- [u0036](text/part-003.md#u0036) 10604. Research (was 10104. Research): 490 → 404 words · named_beneficiary:4
+- [u0037](text/part-003.md#u0037) 10605. Energy (was 10106. Energy): 25 → 25 words
+- [u0038](text/part-003.md#u0038) 10606. Horticulture (was 10107. Horticulture): 421 → 386 words · environment:1;named_beneficiary:1
+- [u0039](text/part-003.md#u0039) 10607. Miscellaneous (was 10108. Miscellaneous): 422 → 405 words · named_beneficiary:2
+- [u0040](text/part-003.md#u0040) 20001. Enhancement of Department of Defense resources for improving the quality of life for military personnel: 582 → 641 words
+- [u0041](text/part-004.md#u0041) 20002. Enhancement of Department of Defense resources for shipbuilding: 451 → 447 words
+- [u0042](text/part-004.md#u0042) 20003. Enhancement of Department of Defense resources for integrated air and missile defense: 272 → 252 words · surveillance:1
+- [u0043](text/part-004.md#u0043) 20004. Enhancement of Department of Defense resources for munitions and defense supply chain resiliency: 1042 → 1196 words
+- [u0044](text/part-004.md#u0044) 20005. Enhancement of Department of Defense resources for scaling low-cost weapons into production: 581 → 627 words
+- [u0046](text/part-004.md#u0046) 20007. Enhancement of Department of Defense resources for air superiority: 167 → 224 words
+- [u0047](text/part-004.md#u0047) 20008. Enhancement of resources for nuclear forces: 395 → 460 words
+- [u0048](text/part-004.md#u0048) 20009. Enhancement of Department of Defense resources to improve capabilities of United States Indo-Pacific Command: 382 → 435 words
+- [u0050](text/part-004.md#u0050) 20011. Improving Department of Defense border support and counter-drug missions: 87 → 107 words
+- [u0051](text/part-004.md#u0051) 20012. Department of Defense oversight: 168 → 90 words
+- [u0073](text/part-006.md#u0073) 50201. Coal leasing (was 80141. Coal leasing): 487 → 310 words · environment:14
+- [u0074](text/part-006.md#u0074) 50202. Coal royalty (was 80143. Coal royalty): 266 → 229 words · environment:2
+- [u0079](text/part-006.md#u0079) 50303. Renewable energy revenue sharing (was 80182. Renewable energy revenue sharing): 453 → 502 words · definition_carveout:1;environment:10
+- [u0080](text/part-006.md#u0080) 50304. Rescission of National Park Service and Bureau of Land Management funds (was 80302. Rescission of National Park Service and Bureau of Land Management Funds): 30 → 60 words · sunset_or_repeal:1
+- [u0082](text/part-006.md#u0082) 50401. Strategic Petroleum Reserve (was 41006. Strategic Petroleum Reserve): 115 → 136 words · sunset_or_repeal:1
+- [u0111](text/part-007.md#u0111) 60025. John F. Kennedy Center for the Performing Arts (was 100008. John F. Kennedy Center for the Performing Arts): 98 → 98 words
+- [u0112](text/part-007.md#u0112) 60026. Project sponsor opt-in fees for environmental reviews (was 80151. Project sponsor opt-in fees for environmental reviews): 480 → 347 words · environment:17
+- [u0113](text/part-007.md#u0113) 70001. References to the Internal Revenue Code of 1986, etc (was 110000. References to the Internal Revenue Code of 1986, etc): 103 → 103 words · override:1
+- [u0124](text/part-007.md#u0124) 70111. Limitation on tax benefit of itemized deductions (was 110011. Limitation on tax benefit of itemized deductions): 249 → 207 words · override:4
+- [u0130](text/part-008.md#u0130) 70117. Extension of rollovers from qualified tuition programs to ABLE accounts permitted (was 110017. Extension of rollovers from qualified tuition programs to ABLE accounts permitted): 44 → 44 words
+- [u0131](text/part-008.md#u0131) 70118. Extension of treatment of certain individuals performing services in the Sinai Peninsula and enhancement to include additional areas (was 110018. Extension of treatment of certain individuals performing services in the Sinai Peninsula and enhancement to include additional areas): 231 → 184 words
+- [u0133](text/part-008.md#u0133) 70120. Limitation on individual deductions for certain state and local taxes, etc (was 112018. Limitation on individual deductions for certain State and local taxes, etc): 2972 → 400 words
+- [u0134](text/part-008.md#u0134) 70201. No tax on tips (was 110101. No tax on tips): 1477 → 1786 words · definition_carveout:1;override:1
+- [u0135](text/part-008.md#u0135) 70202. No tax on overtime (was 110102. No tax on overtime): 657 → 956 words · definition_carveout:1;surveillance:2
+- [u0136](text/part-008.md#u0136) 70203. No tax on car loan interest (was 110104. No tax on car loan interest): 1536 → 1491 words · definition_carveout:4;environment:1;override:1
+- [u0141](text/part-010.md#u0141) 70304. Extension and enhancement of paid family and medical leave credit (was 110106. Extension and enhancement of paid family and medical leave credit): 649 → 648 words · definition_carveout:1;override:3
+- [u0143](text/part-010.md#u0143) 70306. Increased dollar limitations for expensing of certain depreciable business assets (was 111103. Increased dollar limitations for expensing of certain depreciable business assets): 165 → 164 words
+- [u0144](text/part-010.md#u0144) 70307. Special depreciation allowance for qualified production property (was 111101. Special depreciation allowance for qualified production property): 996 → 1309 words · definition_carveout:3;environment:1;override:2
+- [u0160](text/part-011.md#u0160) 70401. Enhancement of employer-provided child care credit (was 110105. Enhancement of employer-provided child care credit): 408 → 404 words
+- [u0161](text/part-011.md#u0161) 70402. Enhancement of adoption credit (was 110107. Enhancement of adoption credit): 289 → 289 words
+- [u0162](text/part-011.md#u0162) 70403. Recognizing Indian tribal governments for purposes of determining whether a child has special needs for purposes of the adoption credit (was 110108. Recognizing Indian tribal governments for purposes of determining whether a child has special needs for purposes of the adoption credit): 74 → 74 words
+- [u0168](text/part-012.md#u0168) 70414. Certain postsecondary credentialing expenses treated as qualified higher education expenses for purposes of 529 accounts (was 110111. Certain postsecondary credentialing expenses treated as qualified higher education expenses for purposes of 529 accounts): 547 → 579 words
+- [u0169](text/part-012.md#u0169) 70415. Modification of excise tax on investment income of certain private colleges and universities (was 112021. Modification of excise tax on investment income of certain private colleges and universities): 1157 → 1009 words
+- [u0170](text/part-012.md#u0170) 70416. Expanding application of tax on excess compensation within tax-exempt organizations (was 112020. Expanding application of tax on excess compensation within tax-exempt organizations): 66 → 93 words
+- [u0176](text/part-014.md#u0176) 70426. 1-percent floor on deduction of charitable contributions made by corporations (was 112027. 1-percent floor on deduction of charitable contributions made by corporations): 419 → 418 words · override:2
+- [u0182](text/part-014.md#u0182) 70432. Repeal of revision to de minimis rules for third party network transactions (was 111104. Repeal of revision to de minimis rules for third party network transactions): 365 → 365 words · override:1
+- [u0183](text/part-014.md#u0183) 70433. Increase in threshold for requiring information reporting with respect to certain payees (was 111105. Increase in threshold for requiring information reporting with respect to certain payees): 269 → 269 words
+- [u0184](text/part-014.md#u0184) 70434. Treatment of certain qualified sound recording productions (was 111107. Treatment of certain qualified sound recording productions): 573 → 569 words · override:4
+- [u0185](text/part-014.md#u0185) 70435. Exclusion of interest on loans secured by rural or agricultural real property (was 111106. Exclusion of interest on loans secured by rural or agricultural real property): 689 → 765 words · definition_carveout:2;override:1
+- [u0188](text/part-014.md#u0188) 70438. Extension of rules for treatment of certain disaster-related personal casualty losses (was 110114. Extension of rules for treatment of certain disaster-related personal casualty losses): 66 → 66 words
+- [u0189](text/part-014.md#u0189) 70439. Restoration of taxable REIT subsidiary asset test (was 111112. Restoration of taxable REIT subsidiary asset test): 42 → 42 words
+- [u0190](text/part-014.md#u0190) 70501. Termination of previously-owned clean vehicle credit (was 112001. Termination of previously-owned clean vehicle credit): 42 → 21 words
+- [u0191](text/part-015.md#u0191) 70502. Termination of clean vehicle credit (was 112002. Termination of clean vehicle credit): 308 → 112 words
+- [u0192](text/part-015.md#u0192) 70503. Termination of qualified commercial clean vehicles credit (was 112003. Termination of qualified commercial clean vehicles credit): 96 → 22 words
+- [u0193](text/part-015.md#u0193) 70504. Termination of alternative fuel vehicle refueling property credit (was 112004. Termination of alternative fuel vehicle refueling property credit): 46 → 23 words
+- [u0194](text/part-015.md#u0194) 70505. Termination of energy efficient home improvement credit (was 112005. Termination of energy efficient home improvement credit): 125 → 93 words
+- [u0195](text/part-015.md#u0195) 70506. Termination of residential clean energy credit (was 112006. Termination of residential clean energy credit): 90 → 83 words
+- [u0197](text/part-015.md#u0197) 70508. Termination of new energy efficient home credit (was 112007. Termination of new energy efficient home credit): 74 → 22 words
+- [u0200](text/part-015.md#u0200) 70511. Termination of clean hydrogen production credit (was 112013. Termination of clean hydrogen production credit): 45 → 21 words
+- [u0203](text/part-017.md#u0203) 70514. Phase-out and restrictions on advanced manufacturing production credit (was 112014. Phase-out and restrictions on advanced manufacturing production credit): 697 → 921 words · definition_carveout:1;environment:10;override:4
+- [u0205](text/part-017.md#u0205) 70521. Extension and modification of clean fuel production credit (was 111111. Extension and modification of clean fuel production credit): 455 → 1324 words · environment:12;override:4
+- [u0206](text/part-017.md#u0206) 70522. Restrictions on carbon oxide sequestration credit (was 112011. Restrictions on carbon oxide sequestration credit): 256 → 505 words · override:1
+- [u0210](text/part-017.md#u0210) 70531. Modifications to de minimis entry privilege for commercial shipments (was 112030. Modifications to de minimis entry privilege for commercial shipments): 203 → 203 words · sunset_or_repeal:1
+- [u0212](text/part-017.md#u0212) 70602. Treatment of payments from partnerships to partners for property or services (was 112032. Treatment of payments from partnerships to partners for property or services): 120 → 120 words
+- [u0213](text/part-018.md#u0213) 70603. Excessive employee remuneration from controlled group members and allocation of deduction (was 112019. Excessive employee remuneration from controlled group members and allocation of deduction): 381 → 381 words
+- [u0216](text/part-018.md#u0216) 70606. Social security number requirement for American Opportunity and Lifetime Learning credits (was 112105. Social security number requirement for American opportunity and lifetime learning credits): 268 → 220 words
+- [u0218](text/part-018.md#u0218) 71101. Moratorium on implementation of rule relating to eligibility and enrollment in Medicare Savings Programs (was 44101. Moratorium on implementation of rule relating to eligibility and enrollment in Medicare Savings Programs): 80 → 164 words
+- [u0219](text/part-018.md#u0219) 71102. Moratorium on implementation of rule relating to eligibility and enrollment for Medicaid, CHIP, and the Basic Health Program (was 44102. Moratorium on implementation of rule relating to eligibility and enrollment for Medicaid, CHIP, and the Basic Health Program): 95 → 173 words
+- [u0225](text/part-018.md#u0225) 71108. Revising home equity limit for determining eligibility for long-term care services under the Medicaid program (was 44109. Revising home equity limit for determining eligibility for long-term care services under the Medicaid program): 391 → 391 words · override:1
+- [u0228](text/part-019.md#u0228) 71111. Moratorium on implementation of rule relating to staffing standards for long-term care facilities under the Medicare and Medicaid programs (was 44121. Moratorium on implementation of rule relating to staffing standards for long-term care facilities under the Medicare and Medicaid programs): 93 → 117 words
+- [u0230](text/part-019.md#u0230) 71113. Federal payments to prohibited entities (was 44126. Federal payments to prohibited entities): 443 → 501 words · override:2
+- [u0234](text/part-019.md#u0234) 71117. Requirements regarding waiver of uniform tax requirement for Medicaid provider tax (was 44134. Requirements regarding waiver of uniform tax requirement for Medicaid provider tax): 577 → 607 words · definition_carveout:1;override:1
+- [u0235](text/part-019.md#u0235) 71118. Requiring budget neutrality for Medicaid demonstration projects under section 1115 (was 44135. Requiring budget neutrality for Medicaid demonstration projects under section 1115): 210 → 360 words · override:1
+- [u0236](text/part-020.md#u0236) 71119. Requirement for States to establish Medicaid community engagement requirements for certain individuals (was 44141. Requirement for States to establish Medicaid community engagement requirements for certain individuals): 2656 → 3438 words · override:20
+- [u0237](text/part-020.md#u0237) 71120. Modifying cost sharing requirements for certain expansion individuals under the Medicaid program (was 44142. Modifying cost sharing requirements for certain expansion individuals under the Medicaid program): 703 → 824 words · override:1;zeroed_out:1
+- [u0239](text/part-020.md#u0239) 71201. Limiting Medicare coverage of certain individuals (was 112103. Limiting Medicare coverage of certain individuals): 467 → 354 words
+- [u0241](text/part-021.md#u0241) 71203. Expanding and clarifying the exclusion for orphan drugs under the Drug Price Negotiation Program (was 44301. Expanding and clarifying the exclusion for orphan drugs under the Drug Price Negotiation Program): 269 → 270 words
+- [u0242](text/part-021.md#u0242) 71301. Permitting premium tax credit only for certain individuals (was 112101. Permitting premium tax credit only for certain individuals): 999 → 583 words
+- [u0243](text/part-021.md#u0243) 71302. Disallowing premium tax credit during periods of medicaid ineligibility due to alien status (was 112102. Disallowing premium tax credit during periods of Medicaid ineligibility due to alien status): 161 → 44 words
+- [u0245](text/part-021.md#u0245) 71304. Disallowing premium tax credit in case of certain coverage enrolled in during special enrollment period (was 112202. Disallowing premium tax credit in case of certain coverage enrolled in during special enrollment period): 217 → 159 words · definition_carveout:1
+- [u0246](text/part-021.md#u0246) 71305. Eliminating limitation on recapture of advance payment of premium tax credit (was 112203. Eliminating limitation on recapture of advance payment of premium tax credit): 119 → 119 words
+- [u0248](text/part-021.md#u0248) 71307. Allowance of bronze and catastrophic plans in connection with health savings accounts (was 110206. Allowance of bronze and catastrophic plans in connection with health savings accounts): 105 → 107 words
+- [u0249](text/part-021.md#u0249) 71308. Treatment of direct primary care service arrangements (was 110205. Treatment of direct primary care service arrangements): 451 → 466 words · definition_carveout:2;override:2
+- [u0251](text/part-021.md#u0251) 72001. Modification of limitation on the public debt (was 113001. Modification of limitation on the public debt): 38 → 38 words
+- [u0255](text/part-022.md#u0255) 82001. Loan repayment (was 30021. Loan repayment): 4121 → 4602 words · definition_carveout:2;sunset_or_repeal:2;zeroed_out:1
+- [u0256](text/part-022.md#u0256) 82002. Deferment; forbearance (was 30022. Deferment; forbearance): 294 → 215 words · sunset_or_repeal:2
+- [u0257](text/part-022.md#u0257) 82003. Loan rehabilitation (was 30023. Loan rehabilitation): 159 → 172 words
+- [u0258](text/part-023.md#u0258) 82004. Public service loan forgiveness (was 30024. Public Service Loan Forgiveness): 217 → 84 words
+- [u0259](text/part-023.md#u0259) 82005. Student loan servicing (was 30025. Student loan servicing): 117 → 102 words
+- [u0260](text/part-023.md#u0260) 83001. Eligibility (was 30031. Eligibility): 698 → 405 words · sunset_or_repeal:1
+- [u0261](text/part-023.md#u0261) 83002. Workforce Pell Grants (was 30032. Workforce pell grants): 1130 → 1046 words
+- [u0262](text/part-023.md#u0262) 83003. Pell shortfall (was 30033. Pell shortfall): 85 → 23 words
+- [u0279](text/part-024.md#u0279) 100001. Applicability of the immigration laws (was 70001. Applicability of the immigration laws): 97 → 96 words
+- [u0280](text/part-024.md#u0280) 100002. Asylum fee (was 70002. Asylum fee): 358 → 380 words · override:2
+- [u0281](text/part-024.md#u0281) 100003. Employment authorization document fees (was 70003. Employment authorization document fees): 833 → 913 words · override:6
+- [u0283](text/part-024.md#u0283) 100005. Special immigrant juvenile fee (was 70005. Special immigrant juvenile fee): 262 → 235 words
+- [u0284](text/part-024.md#u0284) 100006. Temporary protected status fee (was 70006. Temporary protected status fee): 327 → 230 words · override:2
+- [u0285](text/part-024.md#u0285) 100007. Visa integrity fee (was 70008. Visa integrity fee): 375 → 392 words · override:2
+- [u0286](text/part-024.md#u0286) 100008. Form I–94 fee (was 70009. Form I–94 fee): 290 → 311 words · override:2
+- [u0288](text/part-024.md#u0288) 100010. Fee relating to renewal and extension of employment authorization for parolees (was 70012. Fee relating to renewal and extension of employment authorization for parolees): 267 → 377 words · override:2
+- [u0290](text/part-024.md#u0290) 100012. Fee relating to renewal and extension of employment authorization for aliens granted temporary protected status (was 70014. Fee relating to renewal and extension of employment authorization for aliens granted temporary protected status): 281 → 393 words · override:2
+- [u0294](text/part-025.md#u0294) 100016. Fee for aliens ordered removed in absentia (was 70021. Fee for aliens ordered removed in absentia): 284 → 375 words · override:3;sunset_or_repeal:1
+- [u0296](text/part-025.md#u0296) 100018. Amendment to authority to apply for asylum (was 70023. Amendment to authority to apply for asylum): 79 → 69 words

@@ -1,0 +1,82 @@
+unit,path,enum,header,words,flags,part,hash,source_url,fetched_at
+u0001,,1.,Short title,13,,,1f5d9da551c8,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0002,I,101.,Livestock mandatory reporting extension,56,,,0476c09d584f,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0003,II,201.,Education for separating members of the armed forces regarding registered apprenticeships,59,,,1f1dad9a61fc,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0004,II,202.,Websites regarding apprenticeship programs,192,,,3aa012647104,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0005,III,301.,Sense of congress,134,,,2b90ccdd1a3e,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0006,III,302.,Retirement for certain employees,2444,override:4,,3e8bc8d443f4,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0007,IV,401.,Expanding automatic enrollment in retirement plans,822,override:6,,4f4a1a7afdf0,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0008,IV,402.,Modification of credit for small employer pension plan startup costs,574,override:2,,2a34e1a0355f,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0009,IV,403.,Promotion of saver’s credit,170,,,dbba62a7503f,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0010,IV,404.,Enhancement of saver’s credit,388,override:1,,084e87c9c5ec,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0011,IV,405.,Enhancement of 403(b) plans,121,,,2ac7f0ab8f23,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0012,IV,406.,Increase in age for required beginning date for mandatory distributions,229,,,3fb5cfeb36e0,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0013,IV,407.,Indexing ira catch-up limit,149,,,2fdab9178187,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0014,IV,408.,"Higher catch-up limit to apply at age 62, 63, and 64",209,,,304e98ab0681,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0015,IV,409.,Pooled employer plans modification,85,,,0d890867cf06,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0016,IV,410.,Multiple employer 403(b) plans,1119,override:4,,25aa2a9c719d,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0017,IV,411.,Treatment of student loan payments as elective deferrals for purposes of matching contributions,1290,,,e55b40b4d152,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0018,IV,412.,Application of credit for small employer pension plan startup costs to employers which join an existing plan,77,,,1d522271242c,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0019,IV,413.,Military spouse retirement plan eligibility credit for small employers,774,definition_carveout:1,,e8a661fbce30,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0020,IV,414.,Small immediate financial incentives for contributing to a plan,255,override:1,,b1df28d64243,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0021,IV,415.,Safe harbor for corrections of employee elective deferral failures,277,liability_shield:1;override:1,,8d9dd5aae2cf,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0022,IV,416.,Improving coverage for part-time workers,677,override:2,,6a9d80445eb1,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0023,IV,417.,Deferral of tax for certain sales of employer stock to employee stock ownership plan sponsored by s corporation,206,,,0cd374af450a,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0024,IV,418.,Certain securities treated as publicly traded in case of employee stock ownership plans,422,named_beneficiary:1;override:1,,7c5b3cefb17d,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0025,IV,419.,Remove required minimum distribution barriers for life annuities,344,,,e169e00fea87,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0026,IV,420.,Qualifying longevity annuity contracts,640,,,d26b99cf997d,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0027,IV,421.,Insurance-dedicated exchange-traded funds,564,,,567464928268,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0028,IV,422.,Recovery of retirement plan overpayments,1859,override:1,,0664330b973c,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0029,IV,423.,Reduction in excise tax on certain accumulations in qualified retirement plans,253,,,fcc1db6a6265,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0030,IV,424.,Performance benchmarks for asset allocation funds,243,,,8c9c690c5d49,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0031,IV,425.,Review and report to congress relating to reporting and disclosure requirements,359,named_beneficiary:2;override:1,,b6e1b8d12d40,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0032,IV,426.,Eliminating unnecessary plan requirements related to unenrolled participants,848,,,ba3682a8fd86,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0033,IV,427.,Retirement savings lost and found,867,,,d31de58dd376,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0034,IV,428.,Updating dollar limit for mandatory distributions,60,,,8ada8e81cde5,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0035,IV,429.,Expansion of employee plans compliance resolution system,720,definition_carveout:1;liability_shield:3;override:1,,cf7d1f79197c,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0036,IV,430.,Eliminate the first day of the month requirement for governmental section 457(b) plans,129,,,657345ed8a49,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0037,IV,431.,One-time election for qualified charitable distribution to split-interest entity; increase in qualified charitable distribution limitation,661,override:2,,8df60353e7a1,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0038,IV,432.,Distributions to firefighters,95,,,965d7b6ba1ef,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0039,IV,433.,Exclusion of certain disability-related first responder retirement payments,422,definition_carveout:1,,3d4ff5926604,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0040,IV,434.,Individual retirement plan statute of limitations for excise tax on excess contributions and certain accumulations,213,,,e941cc72a15a,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0041,IV,435.,Requirement to provide paper statements in certain cases,655,,,6949d09ca8fe,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0042,IV,436.,Separate application of top heavy rules to defined contribution plans covering excludible employees,135,override:1,,b9715e64d1d4,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0043,IV,437.,Repayment of qualified birth or adoption distribution limited to 3 years,87,,,0641515f4353,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0044,IV,438.,Employer may rely on employee certifying that deemed hardship distribution conditions are met,432,,,7e37c951088f,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0045,IV,439.,Penalty-free withdrawals from retirement plans for individuals in case of domestic abuse,866,override:2,,8d77b550baed,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0046,IV,440.,Reform of family attribution rules,496,,,c2c45810907b,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0047,IV,441.,Amendments to increase benefit accruals under plan for previous plan year allowed until employer tax return due date,188,,,a6ca81c1ce47,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0048,IV,442.,Retroactive first year elective deferrals for sole proprietors,156,override:1,,a3cceb686d94,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0049,IV,443.,Limiting cessation of ira treatment to portion of account involved in a prohibited transaction,287,,,0c629d7ea82b,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0050,IV,444.,Review of pension risk transfer interpretive bulletin,90,,,e14a589e09a2,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0051,IV,445.,Amendments relating to setting every community up for retirement enhancement act of 2019,311,definition_carveout:1,,8da19d8ca483,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0052,IV,446.,Provisions relating to plan amendments,574,judicial_review:1;override:2,,047907b06371,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0053,IV,447.,Simple and sep roth iras,643,definition_carveout:1,,0acaf9fe3bd5,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0054,IV,448.,Hardship withdrawal rules for 403(b) plans,255,,,9680738be90e,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0055,IV,449.,Elective deferrals generally limited to regular contribution limit,125,,,0eb8d92a1c23,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0056,IV,450.,Optional treatment of employer matching contributions as roth contributions,285,,,844e57b97a82,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0057,V,501.,Boots to business program,1178,,,ec06ec20e190,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0058,VI,601.,Increased punishment for human trafficking in school zones,213,,,a80e75c84b51,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0059,VI,602.,Increased punishment for coercion and enticement in school zones,372,override:1,,38cf51e4d72c,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0060,VII,701.,Establishment of commission,342,,,129ddeb8b17a,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0061,VII,702.,Duties of the commission,573,,,f713b465f253,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0062,VII,703.,Administrative provisions,343,override:1,,3b93c5827292,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0063,VIII,801.,Selectusa defined,28,,,71e1f68dec4d,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0064,VIII,802.,Findings,233,,,3760f94a647c,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0065,VIII,803.,Coordination with state-level economic development organizations,177,,,ffd9e8df4691,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0066,VIII,804.,Report on increasing foreign direct investment in semiconductor-related manufacturing and production,176,,,60b0a99f68cb,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0067,IX,901.,Approval of certain equipment,438,,,e56f5711356e,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0068,X,1001.,Findings,167,,,47a23853e941,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0069,X,1002.,Extension of authority to enter into leases of non-excess property of the national aeronautics and space administration,38,,,570aa65d1764,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0070,XI,1101.,Hearings,132,,,c9c06564ccfb,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0071,XII,1201.,Code of official conduct,302,override:1,,76e29866a6af,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0072,XIII,1301.,Study on foreign ports,340,,,633122afc3ad,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0073,XIV,1401.,Determination of budgetary effects,68,,,fb86e059c618,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0074,XV,1501.,Frequency of board of directors meetings,251,,,cd0201fb2b5e,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0075,XVI,1601.,Appropriations,31,,,9f28a439bb3a,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0076,XVI / Department of Health and Human Services / Health resources and services administration,,,79,,,df487d233a48,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0077,XVI / Department of Agriculture / Executive operations,,,16,,,9c8879611f7e,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0078,XVI / Department of State / Capital investment fund,,,20,,,b31b72c75db0,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0079,XVI / Department of Defense / Operation and maintenance,,,24,,,6403fdc5516b,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0080,"XVI / Department of Homeland Security / Departmental management, intelligence, situational awareness, and oversight",,,16,,,13a80e5f1cf3,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03
+u0081,XVI / Department of Energy / Energy programs,,,26,,,cf29d44b4b2a,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,2025-01-03

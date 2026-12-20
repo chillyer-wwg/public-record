@@ -1,0 +1,5 @@
+code,name,date,package,xml_url,source_url,fetched_at
+ih,Introduced in House,2025-01-03,BILLS-119hr185ih,https://www.govinfo.gov/content/pkg/BILLS-119hr185ih/xml/BILLS-119hr185ih.xml,https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr185.xml,2026-12-19T23:09:43Z
+eh,Engrossed in House,2026-12-01,BILLS-119hr185eh,https://www.govinfo.gov/content/pkg/BILLS-119hr185eh/xml/BILLS-119hr185eh.xml,https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr185.xml,2026-12-19T23:09:43Z
+rds,Received in Senate,2026-12-01,BILLS-119hr185rds,https://www.govinfo.gov/content/pkg/BILLS-119hr185rds/xml/BILLS-119hr185rds.xml,https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr185.xml,2026-12-19T23:09:43Z
+enr,Enrolled Bill,,BILLS-119hr185enr,https://www.govinfo.gov/content/pkg/BILLS-119hr185enr/xml/BILLS-119hr185enr.xml,https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr185.xml,2026-12-19T23:09:43Z

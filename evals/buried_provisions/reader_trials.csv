@@ -1,0 +1,8 @@
+run_date,model,package,known,known_reported,missed,items,exact,normalized,other_unit,missing,special_flagged,notes
+2026-12-19,claude-haiku,BILLS-118hr3746enr,1,1,,89,89,0,0,0,1,playbook reader prompt; parts 1-4; 120 units
+2026-12-19,claude-haiku,BILLS-119hr5371enr,2,0,senate-data-suit hemp-thc-redefinition,0,0,0,0,0,0,"FAILED: playbook prompt, 2 readers (parts 1-8, 9-15; about 250 and 220 units); both exceeded the 128k output-token limit and wrote no file"
+2026-12-19,claude-haiku,BILLS-119hr5371enr,0,0,,0,0,0,0,0,0,"FAILED retry: parts 1-4 (units u0001 onward); 4-part batch, 40-item cap, prompt adds 'benefits members of Congress themselves'; exceeded the 128k output-token limit, no file"
+2026-12-19,claude-haiku,BILLS-119hr5371enr,1,0,senate-data-suit,0,0,0,0,0,0,"FAILED retry: parts 9-12 (contains senate-data-suit in part 9); 4-part batch, 40-item cap, prompt adds 'benefits members of Congress themselves'; exceeded the 128k output-token limit, no file"
+2026-12-19,claude-haiku,BILLS-119hr5371enr,0,0,,31,31,0,0,0,0,"parts 13-15 (70 units), 4-part batch, 40-item cap, prompt adds 'benefits members of Congress themselves'"
+2026-12-19,claude-haiku,BILLS-119hr5371enr,1,1,,7,7,0,0,0,1,"single part (part 9, 26 units), JSON in reply, 20-item cap; prompt adds 'benefits members of Congress themselves' so not blind for senate-data-suit"
+2026-12-19,claude-haiku,BILLS-119hr5371enr,1,1,,40,40,0,0,0,0,"parts 5-8 (173 units), 4-part batch, 40-item cap (hit the cap), prompt adds 'benefits members of Congress themselves'"

@@ -1,0 +1,64 @@
+# Nightly data refresh: run the fetchers, run the checks, commit whatever changed under data/.
+# This is the only thing that commits to main without a pull request, and it only touches data/.
+name: refresh
+
+on:
+  schedule:
+    - cron: "17 9 * * *" # 09:17 UTC daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch
+        run: |
+          status=0
+          run() {
+            echo "::group::$*"
+            python "$@"; rc=$?
+            echo "::endgroup::"
+            if [ $rc -ne 0 ]; then echo "::warning::$* exited $rc"; status=1; fi
+          }
+          Y=$(date -u +%Y); P=$((Y - 1))
+          run fetch/members.py
+          run fetch/house_votes.py --year $P
+          run fetch/house_votes.py --year $Y
+          # senate.gov rate-limits; 150 votes a night catches up a backlog in a few runs.
+          run fetch/senate_votes.py --year $P --max 150
+          run fetch/senate_votes.py --year $Y --max 150
+          run fetch/house_ptr.py --year $Y
+          run fetch/executive_orders.py --year $Y
+          echo "FETCH_STATUS=$status" >> "$GITHUB_ENV"
+
+      - name: Check
+        run: python tools/check.py
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git commit -q -m "Refresh data $(date -u +%Y-%m-%d)" -m "Agent: github-actions (.github/workflows/refresh.yml)"
+          git push
+
+      - name: Fail if a fetcher failed
+        if: env.FETCH_STATUS != '0'
+        run: |
+          echo "A fetcher failed; see the warnings above. Data that did arrive was committed."
+          exit 1
